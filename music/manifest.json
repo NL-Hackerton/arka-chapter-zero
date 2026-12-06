@@ -1,0 +1,577 @@
+{
+  "version": 2,
+  "generatedOn": "2026-11-08",
+  "license": {
+    "termsUrl": "https://suno.com/terms",
+    "termsRevision": "2026-08-10",
+    "effectiveDate": "2026-09-03",
+    "basis": "Generated under verified Pro account; each selected clip acquired through official Unlock & Download. Incidental conversion and level adjustment preserve provenance.",
+    "limits": "Suno does not warrant copyright vesting or uniqueness. Contest-specific AI music rules are not yet identified."
+  },
+  "tracks": {
+    "menu": {
+      "file": "arka/menu.mp3",
+      "url": "/music/arka/menu.mp3",
+      "title": "열린 지팡이의 광장",
+      "use": "따뜻하고 세련된 아르카 광장, 큰챙 모자 시민 마법사들의 여유로운 일상과 출동 전 설렘",
+      "duration": 119.7335,
+      "loop": true,
+      "loopNote": "Short click-prevention edge fades; not verified as a beat-perfect seamless loop.",
+      "bytes": 2395928,
+      "sha256": "40feffecd0eff0200b8ae813afda5f14f8b80d2f4cd92f2739284175121039ee",
+      "format": {
+        "codec": "mp3",
+        "bitrate": "160k CBR",
+        "sampleRate": 48000,
+        "channels": 2
+      },
+      "loudness": {
+        "integratedLufs": -20.43,
+        "lra": 3.7,
+        "truePeakDbtp": -8.05
+      },
+      "source": {
+        "service": "Suno",
+        "model": "v6",
+        "clipId": "a63fa8aa-0758-4d09-a880-5dd9a10bd779",
+        "url": "https://suno.com/song/a63fa8aa-0758-4d09-a880-5dd9a10bd779",
+        "planAtGeneration": "Pro (verified in account UI)",
+        "downloadChannel": "Official Download > Unlock & Download",
+        "filename": "menu.m4a",
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "codec": "opus",
+        "duration": 119.72,
+        "bytes": 2230250,
+        "sha256": "e852f486bdc7ac09973e3dfa36f5cfba4a0fe04ee0ab26296b7d648107e484e3",
+        "lyricsLabel": "[Instrumental]",
+        "prompt": "118 BPM, instrumental arcane-cyberpunk future garage, sleek chill electro. Immediate warm two-step groove from bar one, steady 2-minute loop-friendly flow, no slow intro, no silence, no big ending tail. Glassy FM prism bell plays a recurring four-note motif (rising fifth, minor third leap, falling whole step) over warm electric piano chords, soft analog bass pulses, crisp rimshot percussion, and airy synth pads. Welcoming civic plaza mood, nimble and curious, clean spacious mix with gentle highs. Instrumental only, no vocals, no vocal chops, no voice, no choir, no chant, no rap.",
+        "requestedBpm": 118,
+        "requestedDurationSeconds": 120,
+        "comment": "made with suno; created=2026-11-08T08:24:51Z; id=a63fa8aa-0758-4d09-a880-5dd9a10bd779"
+      },
+      "processing": [
+        "linear volume -3.870dB",
+        "5ms fade-in,40ms fade-out",
+        "48kHz stereo MP3 160k CBR",
+        "Original Suno provenance comment retained with map_metadata 0"
+      ]
+    },
+    "map-neon": {
+      "file": "arka/map-neon.mp3",
+      "url": "/music/arka/map-neon.mp3",
+      "title": "네온 시티: 심야 레일 교차로",
+      "use": "비 젖은 야간 도심 상권과 고가 레일, 단층 옥상과 골목을 가로지르는 고속 시가전",
+      "duration": 119.6535,
+      "loop": true,
+      "loopNote": "Short click-prevention edge fades; not verified as a beat-perfect seamless loop.",
+      "bytes": 2394488,
+      "sha256": "05d70115bfd8758b1be18b9989d40e9b4fa86054c5a3d7ed1631357964613b08",
+      "format": {
+        "codec": "mp3",
+        "bitrate": "160k CBR",
+        "sampleRate": 48000,
+        "channels": 2
+      },
+      "loudness": {
+        "integratedLufs": -20.41,
+        "lra": 4.4,
+        "truePeakDbtp": -7.95
+      },
+      "source": {
+        "service": "Suno",
+        "model": "v6",
+        "clipId": "0773a024-82d9-4607-914e-ca71fa68b660",
+        "url": "https://suno.com/song/0773a024-82d9-4607-914e-ca71fa68b660",
+        "planAtGeneration": "Pro (verified in account UI)",
+        "downloadChannel": "Official Download > Unlock & Download",
+        "filename": "map-neon.m4a",
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "codec": "opus",
+        "duration": 119.64,
+        "bytes": 2054762,
+        "sha256": "eb5bc31afa7f58b5e07f2463342914606b19265a6f06cb57e5170779ae47efc9",
+        "lyricsLabel": "[Instrumental]",
+        "prompt": "168 BPM, instrumental sleek cyberpunk drum and bass, nocturnal liquid-neuro electro. Immediate driving two-step breakbeat from bar one, steady 2-minute loop-friendly momentum, no long intro, no silence, no huge outro. Tight controlled sub-bass, agile mid-bass pulses, neon analog arpeggios, and a glassy FM prism bell playing a crisp four-note motif (rising fifth, minor third leap, falling whole step). Midnight transit rooftops and wet neon alleys mood. Uncluttered midrange and open upper-mid headroom for combat SFX, no piercing sustained lead. Instrumental only, no vocals, no vocal chops, no voice, no chant, no choir.",
+        "requestedBpm": 168,
+        "requestedDurationSeconds": 120,
+        "comment": "made with suno; created=2026-11-08T08:45:25Z; id=0773a024-82d9-4607-914e-ca71fa68b660"
+      },
+      "processing": [
+        "linear volume -3.860dB",
+        "5ms fade-in,40ms fade-out",
+        "48kHz stereo MP3 160k CBR",
+        "Original Suno provenance comment retained with map_metadata 0"
+      ]
+    },
+    "map-aether": {
+      "file": "arka/map-aether.mp3",
+      "url": "/music/arka/map-aether.mp3",
+      "title": "창공 정원: 수정 수로의 바람",
+      "use": "맑고 푸른 하늘 아래 흰 계단식 테라스와 수정 수로, 아치 회랑 사이로 바람을 타는 청량한 고지대 전장",
+      "duration": 119.8135,
+      "loop": true,
+      "loopNote": "Short click-prevention edge fades; not verified as a beat-perfect seamless loop.",
+      "bytes": 2397848,
+      "sha256": "5e11a3df753ba89dddcbc896b5b3b925f8e7d74c5c8e2e1d7b280cb6982f27f9",
+      "format": {
+        "codec": "mp3",
+        "bitrate": "160k CBR",
+        "sampleRate": 48000,
+        "channels": 2
+      },
+      "loudness": {
+        "integratedLufs": -20.46,
+        "lra": 3.0,
+        "truePeakDbtp": -8.21
+      },
+      "source": {
+        "service": "Suno",
+        "model": "v6",
+        "clipId": "e05b1dc9-d575-4a27-81bf-64a930b6c67d",
+        "url": "https://suno.com/song/e05b1dc9-d575-4a27-81bf-64a930b6c67d",
+        "planAtGeneration": "Pro (verified in account UI)",
+        "downloadChannel": "Official Download > Unlock & Download",
+        "filename": "map-aether.m4a",
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "codec": "opus",
+        "duration": 119.8,
+        "bytes": 2155792,
+        "sha256": "6de27725fc0155aa417c8068ae1abe6881bdf0d4eef47d84c62b2ffdc41ad5ec",
+        "lyricsLabel": "[Instrumental]",
+        "prompt": "160 BPM, instrumental sunlit arcane breakbeat, melodic kinetic electro. Immediate nimble syncopated drum groove from bar one, steady 2-minute loop-friendly arrangement, no slow intro, no silence, no dramatic ending tail. Sparkling crystal marimba and plucked harp-synth state a bright four-note motif (rising fifth, minor third leap, falling whole step) over breezy airy pads and bouncy clean synth bass. High-altitude white garden terraces and clear blue sky mood. Crisp drum transients, open mid-high headroom for spell SFX, no harsh highs or crowded leads. Instrumental only, no vocals, no vocal chops, no voice, no choir, no chant.",
+        "requestedBpm": 160,
+        "requestedDurationSeconds": 120,
+        "comment": "made with suno; created=2026-11-08T08:45:43Z; id=e05b1dc9-d575-4a27-81bf-64a930b6c67d"
+      },
+      "processing": [
+        "linear volume -4.190dB",
+        "5ms fade-in,40ms fade-out",
+        "48kHz stereo MP3 160k CBR",
+        "Original Suno provenance comment retained with map_metadata 0"
+      ]
+    },
+    "map-flat": {
+      "file": "arka/map-flat.mp3",
+      "url": "/music/arka/map-flat.mp3",
+      "title": "프리즘 평원: 영점 표준 경기장",
+      "use": "프리즘 중재원이 다진 탁 트인 공인 경기장, 규격 엄폐벽 사이에서 정직하게 사거리와 조준을 겨루는 승부",
+      "duration": 119.9335,
+      "loop": true,
+      "loopNote": "Short click-prevention edge fades; not verified as a beat-perfect seamless loop.",
+      "bytes": 2400248,
+      "sha256": "bdcd09365364b7db9b34af8372202333a4a55245d8dd3bc3c01e80552b060264",
+      "format": {
+        "codec": "mp3",
+        "bitrate": "160k CBR",
+        "sampleRate": 48000,
+        "channels": 2
+      },
+      "loudness": {
+        "integratedLufs": -20.4,
+        "lra": 3.2,
+        "truePeakDbtp": -8.3
+      },
+      "source": {
+        "service": "Suno",
+        "model": "v6",
+        "clipId": "79fead58-f494-4166-a14d-fb49e3571dfa",
+        "url": "https://suno.com/song/79fead58-f494-4166-a14d-fb49e3571dfa",
+        "planAtGeneration": "Pro (verified in account UI)",
+        "downloadChannel": "Official Download > Unlock & Download",
+        "filename": "map-flat.m4a",
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "codec": "opus",
+        "duration": 119.92,
+        "bytes": 2008958,
+        "sha256": "4d19d2c10e6abbeca1930248f2828930fb29096eb3b1e8b58a05e829ced4067c",
+        "lyricsLabel": "[Instrumental]",
+        "prompt": "150 BPM, instrumental precision tournament tech-electro, kinetic synth-breakbeat. Immediate punchy kick and syncopated ghost-snare groove from bar one, steady 2-minute loop-friendly drive, no long intro, no silence, no big finale tail. Clocked 16th-note sequencer bassline, dry geometric synth stabs, and a clean square-bell pluck playing a focused four-note motif (rising fifth, minor third leap, falling whole step). Open daylight arena and fair competitive duel mood. Tight low end, uncluttered midrange with clear SFX headroom, no piercing sustained lead. Instrumental only, no vocals, no vocal chops, no voice, no chant, no choir.",
+        "requestedBpm": 150,
+        "requestedDurationSeconds": 120,
+        "comment": "made with suno; created=2026-11-08T08:45:58Z; id=79fead58-f494-4166-a14d-fb49e3571dfa"
+      },
+      "processing": [
+        "linear volume -4.110dB",
+        "5ms fade-in,40ms fade-out",
+        "48kHz stereo MP3 160k CBR",
+        "Original Suno provenance comment retained with map_metadata 0"
+      ]
+    },
+    "map-abyss": {
+      "file": "arka/map-abyss.mp3",
+      "url": "/music/arka/map-abyss.mp3",
+      "title": "공중섬 균열: 무중력 단층 다리",
+      "use": "중력 역류로 허공에 뜬 부유섬과 다리, 발밑 허공의 아찔한 긴장감과 공중 대시 기동",
+      "duration": 119.9335,
+      "loop": true,
+      "loopNote": "Short click-prevention edge fades; not verified as a beat-perfect seamless loop.",
+      "bytes": 2400248,
+      "sha256": "fed0c44eeaeffa74a2fef6b9388c8b5c200e6747e8b5474a695317267fdbb279",
+      "format": {
+        "codec": "mp3",
+        "bitrate": "160k CBR",
+        "sampleRate": 48000,
+        "channels": 2
+      },
+      "loudness": {
+        "integratedLufs": -20.41,
+        "lra": 4.2,
+        "truePeakDbtp": -7.73
+      },
+      "source": {
+        "service": "Suno",
+        "model": "v6",
+        "clipId": "06f46a2f-b276-43e6-be6d-9e4efc4149b4",
+        "url": "https://suno.com/song/06f46a2f-b276-43e6-be6d-9e4efc4149b4",
+        "planAtGeneration": "Pro (verified in account UI)",
+        "downloadChannel": "Official Download > Unlock & Download",
+        "filename": "map-abyss.m4a",
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "codec": "opus",
+        "duration": 119.92,
+        "bytes": 2037080,
+        "sha256": "c57171e60b20716733b65008b78c5e6bb6edba7c6a48bc3920deba35b389513a",
+        "lyricsLabel": "[Instrumental]",
+        "prompt": "164 BPM, instrumental zero-gravity darksynth breakbeat, tense atmospheric drum and bass. Immediate agile breakbeat and deep resonant bass pulse from bar one, steady 2-minute loop-friendly momentum, no slow ambient intro, no silence, no long outro. Stereo-delayed crystal glass pluck echoes a four-note motif (rising fifth, minor third leap, falling whole step) across wide space with subtle wind-filtered synth pulses. Floating sky-island rift and narrow bridge vertigo mood. Clean transients, uncluttered mid-highs for combat SFX, no piercing high lead. Instrumental only, no vocals, no vocal chops, no voice, no choir, no chant.",
+        "requestedBpm": 164,
+        "requestedDurationSeconds": 120,
+        "comment": "made with suno; created=2026-11-08T08:46:13Z; id=06f46a2f-b276-43e6-be6d-9e4efc4149b4"
+      },
+      "processing": [
+        "linear volume -3.960dB",
+        "5ms fade-in,40ms fade-out",
+        "48kHz stereo MP3 160k CBR",
+        "Original Suno provenance comment retained with map_metadata 0"
+      ]
+    },
+    "boss-fire": {
+      "file": "arka/boss-fire.mp3",
+      "url": "/music/arka/boss-fire.mp3",
+      "title": "열화 군주: 가마 영점의 용광",
+      "use": "서쪽 대로의 열기 영점을 붙드는 거대 열화 투영체, 가마 참격과 화구 급강하로 몰아치는 저돌적인 열기",
+      "duration": 120.0135,
+      "loop": true,
+      "loopNote": "Short click-prevention edge fades; not verified as a beat-perfect seamless loop.",
+      "bytes": 2401688,
+      "sha256": "dd537b0585d28e68910df4dbd9d3784e1608fa99c69659d2d7662eaebc48254f",
+      "format": {
+        "codec": "mp3",
+        "bitrate": "160k CBR",
+        "sampleRate": 48000,
+        "channels": 2
+      },
+      "loudness": {
+        "integratedLufs": -20.4,
+        "lra": 3.0,
+        "truePeakDbtp": -9.0
+      },
+      "source": {
+        "service": "Suno",
+        "model": "v6",
+        "clipId": "08a52d44-507a-44ad-9096-88b9eb8a9651",
+        "url": "https://suno.com/song/08a52d44-507a-44ad-9096-88b9eb8a9651",
+        "planAtGeneration": "Pro (verified in account UI)",
+        "downloadChannel": "Official Download > Unlock & Download",
+        "filename": "boss-fire.m4a",
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "codec": "opus",
+        "duration": 120.0,
+        "bytes": 1903633,
+        "sha256": "0270c837805cc80f3e5ff8402aa6f32c69bfa33ba294aa3d924033661df960ee",
+        "lyricsLabel": "[Instrumental]",
+        "prompt": "166 BPM, instrumental molten industrial electro-rock, aggressive cyber breakbeat. Immediate full-energy riff and punchy breakbeat from bar one, steady 2-minute loop-friendly drive, no slow intro, no silence, no huge ending tail. Gritty low-mid overdriven synth chugs, metallic anvil rim hits, tight sub-bass, and a warm brassy analog synth stating a fierce staccato four-note motif (rising fifth, minor third leap, falling whole step). Blazing arena boss duel mood. Controlled upper mids leaving clear room for fire and hit SFX, no screeching guitar or piercing lead. Instrumental only, no vocals, no vocal chops, no voice, no chant, no choir.",
+        "requestedBpm": 166,
+        "requestedDurationSeconds": 120,
+        "comment": "made with suno; created=2026-11-08T08:46:29Z; id=08a52d44-507a-44ad-9096-88b9eb8a9651"
+      },
+      "processing": [
+        "linear volume -4.520dB",
+        "5ms fade-in,40ms fade-out",
+        "48kHz stereo MP3 160k CBR",
+        "Original Suno provenance comment retained with map_metadata 0"
+      ]
+    },
+    "boss-storm": {
+      "file": "arka/boss-storm.mp3",
+      "url": "/music/arka/boss-storm.mp3",
+      "title": "전격 군주: 고압 전류의 경계",
+      "use": "동쪽 대로의 송전 영점을 쥔 전격 투영체, 도약 방전탄과 접지 회귀가 교차하는 초고속 고전압 교전",
+      "duration": 119.9735,
+      "loop": true,
+      "loopNote": "Short click-prevention edge fades; not verified as a beat-perfect seamless loop.",
+      "bytes": 2400728,
+      "sha256": "b133516fad049dfcab6972d863dff7752ce8dbc90ed9b086908ff5b76fada663",
+      "format": {
+        "codec": "mp3",
+        "bitrate": "160k CBR",
+        "sampleRate": 48000,
+        "channels": 2
+      },
+      "loudness": {
+        "integratedLufs": -20.42,
+        "lra": 3.8,
+        "truePeakDbtp": -8.67
+      },
+      "source": {
+        "service": "Suno",
+        "model": "v6",
+        "clipId": "621a552a-409b-4fba-9c83-45cca4740d43",
+        "url": "https://suno.com/song/621a552a-409b-4fba-9c83-45cca4740d43",
+        "planAtGeneration": "Pro (verified in account UI)",
+        "downloadChannel": "Official Download > Unlock & Download",
+        "filename": "boss-storm.m4a",
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "codec": "opus",
+        "duration": 119.96,
+        "bytes": 2023622,
+        "sha256": "687c5a3578ae47f1777afb821dbfdd3a269f2fd3a41822e06f2a02b1e180f0fa",
+        "lyricsLabel": "[Instrumental]",
+        "prompt": "174 BPM, instrumental high-voltage neuro-electro, kinetic glitch drum and bass. Immediate razor-crisp fast breakbeat from bar one, steady 2-minute loop-friendly rush, no slow intro, no breakdown silence, no long outro. Snappy electrostatic mid-bass stabs, tight sub-pulse, micro-edited snare rolls, and a sharp FM zap-bell firing a syncopated four-note motif (rising fifth, minor third leap, falling whole step). Barometric lightning boss duel mood. Clean uncluttered mix with open mid-high headroom so thunder SFX cut through, no harsh white-noise wash or piercing lead. Instrumental only, no vocals, no vocal chops, no voice, no choir, no chant.",
+        "requestedBpm": 174,
+        "requestedDurationSeconds": 120,
+        "comment": "made with suno; created=2026-11-08T08:46:49Z; id=621a552a-409b-4fba-9c83-45cca4740d43"
+      },
+      "processing": [
+        "linear volume -3.880dB",
+        "5ms fade-in,40ms fade-out",
+        "48kHz stereo MP3 160k CBR",
+        "Original Suno provenance comment retained with map_metadata 0"
+      ]
+    },
+    "boss-reaper": {
+      "file": "arka/boss-reaper.mp3",
+      "url": "/music/arka/boss-reaper.mp3",
+      "title": "해체 군주: 절단선의 침묵",
+      "use": "남북 외곽 길목에서 잔류 파장을 베는 중립 해체 투영체, 무겁고 단호하게 조여 오는 단두날과 원형 절단실",
+      "duration": 119.4135,
+      "loop": true,
+      "loopNote": "Short click-prevention edge fades; not verified as a beat-perfect seamless loop.",
+      "bytes": 2389688,
+      "sha256": "2b51557556e4a6f35fa800f16c48bedf3145b4429817f5c30cb3b0720a92aad8",
+      "format": {
+        "codec": "mp3",
+        "bitrate": "160k CBR",
+        "sampleRate": 48000,
+        "channels": 2
+      },
+      "loudness": {
+        "integratedLufs": -20.44,
+        "lra": 4.9,
+        "truePeakDbtp": -8.42
+      },
+      "source": {
+        "service": "Suno",
+        "model": "v6",
+        "clipId": "a38865f9-947d-457e-840c-567237f5efe7",
+        "url": "https://suno.com/song/a38865f9-947d-457e-840c-567237f5efe7",
+        "planAtGeneration": "Pro (verified in account UI)",
+        "downloadChannel": "Official Download > Unlock & Download",
+        "filename": "boss-reaper.m4a",
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "codec": "opus",
+        "duration": 119.4,
+        "bytes": 1871995,
+        "sha256": "f8e6c975c0774439e5cb7e7fdf8e750159680a05d281c27807b31069f13bb0f7",
+        "lyricsLabel": "[Instrumental]",
+        "prompt": "144 BPM, instrumental heavy midtempo industrial darksynth, grim cyber-electro. Immediate weighty pendulum kick-snare groove from bar one, steady 2-minute loop-friendly pulse, no slow cinematic intro, no silence, no big outro tail. Dark gritty saw-bass, crisp short metallic scrape percussion, and a low tubular bell paired with dark cello-synth tolling a solemn four-note motif (rising fifth, minor third leap, falling whole step). Relentless spectral reaper boss mood. Controlled low end and open upper-mid space for combat SFX, no piercing high lead. Instrumental only, no vocals, no vocal chops, no voice, no choir, no chant, no Latin choir.",
+        "requestedBpm": 144,
+        "requestedDurationSeconds": 120,
+        "comment": "made with suno; created=2026-11-08T08:47:04Z; id=a38865f9-947d-457e-840c-567237f5efe7"
+      },
+      "processing": [
+        "linear volume -4.300dB",
+        "5ms fade-in,40ms fade-out",
+        "48kHz stereo MP3 160k CBR",
+        "Original Suno provenance comment retained with map_metadata 0"
+      ]
+    },
+    "boss-shadow": {
+      "file": "arka/boss-shadow.mp3",
+      "url": "/music/arka/boss-shadow.mp3",
+      "title": "차광 군주: 여섯 경호원의 진형",
+      "use": "검보라 차광 파장과 하늘빛 절단광 속에서 경호원·6인 방호대를 일사불란하게 지휘하는 전술 교전",
+      "duration": 119.4135,
+      "loop": true,
+      "loopNote": "Short click-prevention edge fades; not verified as a beat-perfect seamless loop.",
+      "bytes": 2389688,
+      "sha256": "61e5f8e1e7c28bd54f9e0962bdfb2bb20875d977a3d68756434e1533c4ab7e90",
+      "format": {
+        "codec": "mp3",
+        "bitrate": "160k CBR",
+        "sampleRate": 48000,
+        "channels": 2
+      },
+      "loudness": {
+        "integratedLufs": -20.45,
+        "lra": 5.5,
+        "truePeakDbtp": -9.43
+      },
+      "source": {
+        "service": "Suno",
+        "model": "v6",
+        "clipId": "7cd894a2-594e-498a-b8a5-db9916c60b25",
+        "url": "https://suno.com/song/7cd894a2-594e-498a-b8a5-db9916c60b25",
+        "planAtGeneration": "Pro (verified in account UI)",
+        "downloadChannel": "Official Download > Unlock & Download",
+        "filename": "boss-shadow.m4a",
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "codec": "opus",
+        "duration": 119.4,
+        "bytes": 1994131,
+        "sha256": "1f0b6f384c5d7658df7e8466e436ca0b287673f2ed979f981a18487765531d91",
+        "lyricsLabel": "[Instrumental]",
+        "prompt": "162 BPM, instrumental stealth-tactical dark breakbeat, nocturnal tech drum and bass. Immediate disciplined ghost-snare groove and prowling triplet sub-bass from bar one, steady 2-minute loop-friendly momentum, no slow intro, no silence, no long outro. Muted cyber-string pluck and cold glass bell trade a precise four-note motif (rising fifth, minor third leap, falling whole step) in tight call-and-response like a coordinated shadow squad. Cool violet-blue blade command mood. Crisp dry mix with wide mid-high headroom for slash SFX, no piercing lead. Instrumental only, no vocals, no vocal chops, no voice, no choir, no chant.",
+        "requestedBpm": 162,
+        "requestedDurationSeconds": 120,
+        "comment": "made with suno; created=2026-11-08T08:47:19Z; id=7cd894a2-594e-498a-b8a5-db9916c60b25"
+      },
+      "processing": [
+        "linear volume -5.050dB",
+        "5ms fade-in,40ms fade-out",
+        "48kHz stereo MP3 160k CBR",
+        "Original Suno provenance comment retained with map_metadata 0"
+      ]
+    },
+    "titan-10": {
+      "file": "arka/titan-10.mp3",
+      "url": "/music/arka/titan-10.mp3",
+      "title": "무인봉쇄 1단계: 평탄화 기체 기동",
+      "use": "10웨이브 16m 평탄화 중장비 거대 로봇 첫 투입, 지면 분쇄와 직선 섬멸 광선의 육중한 기계 위압감",
+      "duration": 119.4535,
+      "loop": true,
+      "loopNote": "Short click-prevention edge fades; not verified as a beat-perfect seamless loop.",
+      "bytes": 2390648,
+      "sha256": "f7bdca62b7bdb4ac911a594f19ca43e342fb11d00e3bdb647595694c7233e8b9",
+      "format": {
+        "codec": "mp3",
+        "bitrate": "160k CBR",
+        "sampleRate": 48000,
+        "channels": 2
+      },
+      "loudness": {
+        "integratedLufs": -20.43,
+        "lra": 6.9,
+        "truePeakDbtp": -9.64
+      },
+      "source": {
+        "service": "Suno",
+        "model": "v6",
+        "clipId": "25821fee-9a8c-490b-aa27-4cd9ec095493",
+        "url": "https://suno.com/song/25821fee-9a8c-490b-aa27-4cd9ec095493",
+        "planAtGeneration": "Pro (verified in account UI)",
+        "downloadChannel": "Official Download > Unlock & Download",
+        "filename": "titan-10.m4a",
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "codec": "opus",
+        "duration": 119.44,
+        "bytes": 1820812,
+        "sha256": "9ab48e0ef9ff00de9243bff465df9215019c17a9cb79d46a66ee7144c2c489b0",
+        "lyricsLabel": "[Instrumental]",
+        "prompt": "165 BPM, instrumental heavy industrial drum and bass, mechanized dark electro. Immediate piston kick-snare drive from bar one, steady 2-minute loop-friendly boss momentum, no slow cinematic buildup, no silence, no huge outro. Hydraulic low-mid mechanical toms, tight restrained sub-bass, gritty syncopated mid-bass, and stern low FM industrial brass stating a heavy four-note motif (rising fifth, minor third leap, falling whole step). Sixteen-meter containment machine awakening mood. Clean transients and open mid-high headroom for red warning alarms and spell SFX, no piercing lead. Instrumental only, no vocals, no vocal chops, no voice, no choir, no chant.",
+        "requestedBpm": 165,
+        "requestedDurationSeconds": 120,
+        "comment": "made with suno; created=2026-11-08T08:47:33Z; id=25821fee-9a8c-490b-aa27-4cd9ec095493"
+      },
+      "processing": [
+        "linear volume -4.950dB",
+        "5ms fade-in,40ms fade-out",
+        "48kHz stereo MP3 160k CBR",
+        "Original Suno provenance comment retained with map_metadata 0"
+      ]
+    },
+    "titan-20": {
+      "file": "arka/titan-20.mp3",
+      "url": "/music/arka/titan-20.mp3",
+      "title": "무인봉쇄 2단계: 탄도 포화 공정",
+      "use": "20웨이브 3발 미사일 폭격 추가 구간, 산개 회피와 다각도 포위 타격을 요구하는 탄도 압박",
+      "duration": 119.2135,
+      "loop": true,
+      "loopNote": "Short click-prevention edge fades; not verified as a beat-perfect seamless loop.",
+      "bytes": 2385848,
+      "sha256": "d0f7f4624bebe69d5ab1fce610a2d0777e9aa73e76b22ce7b7e12ab22d1c92f9",
+      "format": {
+        "codec": "mp3",
+        "bitrate": "160k CBR",
+        "sampleRate": 48000,
+        "channels": 2
+      },
+      "loudness": {
+        "integratedLufs": -20.44,
+        "lra": 2.9,
+        "truePeakDbtp": -8.78
+      },
+      "source": {
+        "service": "Suno",
+        "model": "v6",
+        "clipId": "99c93527-f17f-49f2-9dde-6dd1fa685c46",
+        "url": "https://suno.com/song/99c93527-f17f-49f2-9dde-6dd1fa685c46",
+        "planAtGeneration": "Pro (verified in account UI)",
+        "downloadChannel": "Official Download > Unlock & Download",
+        "filename": "titan-20.m4a",
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "codec": "opus",
+        "duration": 119.2,
+        "bytes": 1960530,
+        "sha256": "aaacdf051fd2c0d2fe65f8628218ab8f0981170344cfe3649ebd52654771b694",
+        "lyricsLabel": "[Instrumental]",
+        "prompt": "170 BPM, instrumental ballistic cyber-industrial drum and bass, escalated dark electro. Immediate urgent breakbeat and crisp 16th-note metallic percussion from bar one, steady 2-minute loop-friendly drive, no slow intro, no silence, no long outro. Syncopated industrial toms, driving sequenced mid-bass, tight sub-bass, and FM brass answered in overlapping canon by a crisp radar-bell pluck on a four-note motif (rising fifth, minor third leap, falling whole step). Multi-target missile barrage urgency. Uncluttered midrange with clear headroom for warning and blast SFX, no harsh high lead. Instrumental only, no vocals, no vocal chops, no voice, no choir, no chant.",
+        "requestedBpm": 170,
+        "requestedDurationSeconds": 120,
+        "comment": "made with suno; created=2026-11-08T08:47:49Z; id=99c93527-f17f-49f2-9dde-6dd1fa685c46"
+      },
+      "processing": [
+        "linear volume -4.000dB",
+        "5ms fade-in,40ms fade-out",
+        "48kHz stereo MP3 160k CBR",
+        "Original Suno provenance comment retained with map_metadata 0"
+      ]
+    },
+    "titan-30": {
+      "file": "arka/titan-30.mp3",
+      "url": "/music/arka/titan-30.mp3",
+      "title": "무인봉쇄 3단계: 심층 영점 임계",
+      "use": "30웨이브 이후 안쪽 빈틈으로 파고들어야 사는 충격파 고리까지 개방된 심층 봉쇄 최고조 위기",
+      "duration": 119.9335,
+      "loop": true,
+      "loopNote": "Short click-prevention edge fades; not verified as a beat-perfect seamless loop.",
+      "bytes": 2400248,
+      "sha256": "16f8b4c4da6110ea460a4d5963b3d269d59020de192effec8ca3f71bd40ffc42",
+      "format": {
+        "codec": "mp3",
+        "bitrate": "160k CBR",
+        "sampleRate": 48000,
+        "channels": 2
+      },
+      "loudness": {
+        "integratedLufs": -20.43,
+        "lra": 6.2,
+        "truePeakDbtp": -9.48
+      },
+      "source": {
+        "service": "Suno",
+        "model": "v6",
+        "clipId": "e6e04a8f-a981-41de-8f16-7caa94922a4f",
+        "url": "https://suno.com/song/e6e04a8f-a981-41de-8f16-7caa94922a4f",
+        "planAtGeneration": "Pro (verified in account UI)",
+        "downloadChannel": "Official Download > Unlock & Download",
+        "filename": "titan-30.m4a",
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "codec": "opus",
+        "duration": 119.92,
+        "bytes": 1906012,
+        "sha256": "9039dd241bd2feb5415dcf771a3ff1332192a4ff7572d6f4b3dbb3f7937db74d",
+        "lyricsLabel": "[Instrumental]",
+        "prompt": "175 BPM, instrumental overdrive neuro-industrial drum and bass, apex darksynth breakbeat. Immediate relentless kick-snare propulsion from bar one, steady 2-minute loop-friendly climax, no slow intro, no silence, no finale stop. Tight seismic sub-pulses, odd-accented metallic toms, fierce syncopated mid-bass, and octave cyber-brass locked with a glassy prism bell on an urgent four-note motif (rising fifth, minor third leap, falling whole step). Deep-protocol shockwave crisis mood. Crisp uncluttered upper mids so alarm and spell SFX stay clear, no piercing lead. Instrumental only, no vocals, no vocal chops, no voice, no choir, no chant.",
+        "requestedBpm": 175,
+        "requestedDurationSeconds": 120,
+        "comment": "made with suno; created=2026-11-08T08:49:15Z; id=e6e04a8f-a981-41de-8f16-7caa94922a4f"
+      },
+      "processing": [
+        "linear volume -4.690dB",
+        "5ms fade-in,40ms fade-out",
+        "48kHz stereo MP3 160k CBR",
+        "Original Suno provenance comment retained with map_metadata 0"
+      ]
+    }
+  }
+}

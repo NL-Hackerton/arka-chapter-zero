@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>ARKA</title>
+    <script type="module" crossorigin src="./assets/game-CnPs82J2.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/game-BhXYwL19.css">
+  </head>
+  <body>
+    <section id="startup" aria-labelledby="startup-title">
+      <div>
+        <h1 id="startup-title">ARKA</h1>
+        <p id="startup-status" role="status">Loading game files… · 게임을 불러오는 중이에요.</p>
+        <noscript><p>Enable JavaScript to play. · JavaScript를 켜 주세요.</p></noscript>
+        <a id="startup-reload" href="">Reload game · 다시 불러오기</a>
+      </div>
+    </section>
+    <div id="stage"></div>
+    <div id="hud"></div>
+
+    <section id="menu" class="screen" hidden>
+      <div class="menu-layout">
+        <div class="menu-main">
+          <h1 class="title-sign"><span class="title-word" lang="en">ARKA</span><small data-en="SPELL ARENA">아르카</small></h1>
+          <div class="menu-card panel">
+            <div id="mode" class="mode-options" role="radiogroup" aria-label="게임 모드" data-en-label="Game mode" aria-describedby="mode-summary">
+              <button type="button" class="mode-option" role="radio" data-mode="ffa" aria-checked="false" data-tip-title="개인전" data-en-tip-title="Free-for-all" data-tip="시간 제한 없는 자유 대전. 입장하면 15초 동안 맵을 투표하고, 맵 사방의 군주와도 싸울 수 있어요." data-en-tip="Fight other players and bosses in an endless arena. Vote on the map for 15 seconds before the match starts."><b data-en="Free-for-all">개인전</b></button>
+              <button type="button" class="mode-option" role="radio" data-mode="team" aria-checked="false" data-tip-title="팀전" data-en-tip-title="Team battle" data-tip="레드와 블루로 나뉘는 팀 대전. 매 판 맵과 방식(킬 레이스·거점 점령·화물 호위)을 투표해요." data-en-tip="Join Red or Blue. Vote on a map and choose Kill Race, Control or Escort each round."><b data-en="Team battle">팀전</b></button>
+              <button type="button" class="mode-option" role="radio" data-mode="doomsday" aria-checked="false" data-tip-title="둠스데이" data-en-tip-title="Doomsday" data-tip="최대 4인 협동으로 몰려오는 로봇을 막아요. 분대에 합류하거나 방을 만들어 출동해요." data-en-tip="Defend against waves of robots. Join a squad or create a room for up to four players."><b data-en="Doomsday">둠스데이</b></button>
+            </div>
+            <p id="mode-summary" class="mode-summary" role="status"></p>
+            <label class="name-plate">
+              <span data-en="Nickname">닉네임</span>
+              <input id="name" maxlength="16" autocomplete="off" spellcheck="false" />
+            </label>
+            <button id="play" class="neon-button big primary" type="button" data-en="Play free-for-all">공개 개인전 입장</button>
+            <button id="menu-chapter" class="neon-button big chapter-entry" type="button" data-en="Chapter Zero" data-en-tip="A solo story level: earn your first casting certification on the Skywatch Observatory roof. About 4 minutes." data-tip="혼자 하는 스토리 레벨이에요. 스카이워치 천문대 옥상에서 첫 마법 인증을 받아요. 약 4분.">챕터 제로</button>
+            <div class="menu-pair">
+              <button id="menu-friends" class="neon-button" type="button" aria-haspopup="dialog" data-en="Custom game" data-en-tip="Create a private room or join a friend with a room code." data-tip="방 코드로 친구와 비공개 방을 만들거나 참가해요.">커스텀 게임</button>
+              <button id="menu-spellbook" class="neon-button" type="button" aria-haspopup="dialog" data-en="Spellbook" data-en-tip="Equip skills in five slots and manage saved builds." data-tip="다섯 칸 스킬 조합과 저장한 조합">스펠북</button>
+              <button id="menu-settings" class="neon-button" type="button" aria-haspopup="dialog" data-en="Settings">설정</button>
+              <button id="menu-training" class="neon-button" type="button" data-en="Practice" data-en-tip="Try any element against training dummies. Change skills in the Spellbook and press P to reset cooldowns." data-tip="체력 높은 허수아비가 곳곳에 있는 개인 연습 공간이에요. 쓰러져도 다시 일어나고, 스펠북으로 원소를 바꿔 가며 써 볼 수 있어요. P를 누르면 쿨타임이 바로 초기화돼요.">연습장</button>
+              <button id="menu-wallet" class="neon-button" type="button" aria-haspopup="dialog" data-en="Crystal shop">결정 상점</button>
+              <button id="menu-tutorial" class="ghost-button" type="button" data-en="Tutorial" data-en-tip="Learn movement, attacks, spells, reactions and builds. Skip at any time." data-tip="연습장에서 이동·공격·스킬·원소 반응·스펠북을 다섯 단계로 차근차근 해 봐요. 언제든 건너뛸 수 있어요.">튜토리얼</button>
+            </div>
+            <p id="menu-error" class="menu-error" role="alert"></p>
+          </div>
+        </div>
+      </div>
+      <footer class="menu-foot">
+        <button type="button" id="menu-language" class="language-switch" lang="en" aria-label="Switch to English">English</button>
+        <nav id="release-links" class="release-links" aria-label="운영 정보" data-en-label="Player support and policies" hidden></nav>
+        <details class="credits">
+          <summary data-en="Credits">크레딧</summary>
+          <p data-en="ARKA · Original character models and animations (Blender) · Sound: Kenney, OpenGameArt, ElevenLabs · Music: Suno · Fonts: Noto Sans KR, Orbitron, Share Tech Mono (OFL)">아르카 · 캐릭터·애니메이션 자체 제작(Blender) · 효과음 Kenney, OpenGameArt, ElevenLabs · 배경음악 Suno · 글꼴 Noto Sans KR, Orbitron, Share Tech Mono (OFL)</p>
+          <p><span data-en="Skill and element icons: Lorc, Delapouite, Willdabeast / game-icons.net, modified (background removed, recolored) · License: CC BY 3.0">스킬·원소 아이콘 Lorc, Delapouite, Willdabeast / game-icons.net, 원본 변경(배경 제거, 재채색) · 라이선스 CC BY 3.0</span> <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer">https://creativecommons.org/licenses/by/3.0/</a></p>
+          <p><a href="licenses.txt" target="_blank" rel="noopener" data-en="Third-party licenses (licenses.txt)">오픈소스·제3자 라이선스 고지 (licenses.txt)</a></p>
+        </details>
+      </footer>
+    </section>
+
+    <section id="lobby" class="screen hidden"></section>
+
+    <section id="pause" class="overlay hidden">
+      <div class="pause-card panel" role="dialog" aria-labelledby="pause-title">
+        <div class="pause-top">
+          <h2 id="pause-title" data-en="Menu">메뉴</h2>
+          <button id="resume" class="neon-button primary" type="button" data-en="Resume">계속하기</button>
+          <div class="pause-pair">
+            <button id="pause-editor" class="neon-button" type="button" data-en="Spellbook">스펠북</button>
+            <button id="pause-settings" class="neon-button" type="button" data-en="Settings">설정</button>
+          </div>
+          <button id="pause-wallet" class="neon-button" type="button" aria-haspopup="dialog" data-en="Crystal shop">결정 상점</button>
+          <button id="pause-restart" class="neon-button hidden" type="button" data-en="Restart chapter">처음부터 다시</button>
+          <button id="leave" class="neon-button danger" type="button" data-en="Leave match">나가기</button>
+        </div>
+        <section id="pause-room" class="room-panel" aria-labelledby="pause-room-name">
+          <div class="room-panel-head">
+            <span id="pause-room-kind" class="room-kind"></span>
+            <b id="pause-room-name" class="room-panel-name"></b>
+          </div>
+          <p id="pause-room-meta" class="room-panel-meta"></p>
+          <div id="pause-room-share"></div>
+          <div id="pause-shuffle" class="room-shuffle hidden">
+            <button id="pause-shuffle-toggle" class="ghost-button" type="button" aria-pressed="false" aria-describedby="pause-shuffle-status"></button>
+            <p id="pause-shuffle-status" class="room-shuffle-status" role="status"></p>
+          </div>
+        </section>
+        <dl id="controls" class="controls"></dl>
+      </div>
+    </section>
+
+    <div id="relock-hint" class="relock-hint hidden"></div>
+
+    <section id="editor-modal" class="overlay hidden">
+      <div class="spellbook panel" role="dialog" aria-modal="true" aria-labelledby="editor-title" tabindex="-1">
+        <div class="modal-head">
+          <h2 id="editor-title" data-en="Spellbook">스펠북</h2>
+          <button id="editor-close" class="ghost-button" type="button" aria-label="스펠북 닫기" data-en="Close" data-en-label="Close Spellbook">닫기</button>
+        </div>
+        <div id="modal-editor"></div>
+      </div>
+    </section>
+
+    <section id="settings-modal" class="overlay hidden">
+      <div class="settings panel" role="dialog" aria-modal="true" aria-labelledby="settings-title" tabindex="-1">
+        <div class="modal-head">
+          <h2 id="settings-title" data-en="Settings">설정</h2>
+          <button id="settings-close" class="ghost-button" type="button" aria-label="설정 닫기" data-en="Close" data-en-label="Close settings">닫기</button>
+        </div>
+        <nav class="settings-jumps" aria-label="설정 항목 바로가기" data-en-label="Settings sections">
+          <button type="button" class="ghost-button" data-settings-target="settings-audio" aria-controls="settings-audio" data-en="Audio">음량</button>
+          <button type="button" class="ghost-button" data-settings-target="settings-graphics" aria-controls="settings-graphics" data-en="Graphics">그래픽</button>
+          <button type="button" class="ghost-button" data-settings-target="settings-touch" aria-controls="settings-touch" data-en="Touch controls">터치 버튼</button>
+          <button type="button" class="ghost-button" data-settings-target="settings-keys" aria-controls="settings-keys" data-en="Key bindings">조작 키</button>
+          <button id="settings-admin-jump" type="button" class="ghost-button hidden" data-settings-target="settings-admin" aria-controls="settings-admin" data-en="Admin">관리자</button>
+          <button id="settings-spells" type="button" class="neon-button settings-spells" aria-haspopup="dialog" data-en="Open Spellbook">스펠북 열기</button>
+        </nav>
+        <div class="settings-scroll">
+          <section id="settings-audio" class="settings-section" aria-labelledby="audio-title" tabindex="-1">
+            <h3 id="audio-title" data-en="Audio">음량</h3>
+            <div class="settings-audio-grid">
+              <label class="volume">
+                <span class="volume-label"><span id="volume-label" data-en="Sound effects">효과음</span><output id="volume-value" for="volume" aria-hidden="true"></output></span>
+                <input id="volume" type="range" min="0" max="100" step="1" aria-labelledby="volume-label" />
+              </label>
+              <label class="volume">
+                <span class="volume-label"><span id="music-volume-label" data-en="Music">배경음악</span><output id="music-volume-value" for="music-volume" aria-hidden="true"></output></span>
+                <input id="music-volume" type="range" min="0" max="100" step="1" aria-labelledby="music-volume-label" />
+              </label>
+            </div>
+          </section>
+          <div id="settings-body"></div>
+        </div>
+        <div id="settings-feedback"></div>
+      </div>
+    </section>
+
+  </body>
+</html>
